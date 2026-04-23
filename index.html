@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arturo Padilla — Portfolio</title>
+  <meta name="description" content="Arturo Padilla's personal portfolio — Windows XP edition" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ═══ BOOT SCREEN ═══ -->
+  <div id="boot-screen">
+    <div class="boot-logo">
+      <div class="win-flag">
+        <div class="fp red"></div>
+        <div class="fp green"></div>
+        <div class="fp blue"></div>
+        <div class="fp yellow"></div>
+      </div>
+      <div class="win-brand">
+        <div class="brand-row">
+          <span class="brand-windows">Arturo Padilla</span>
+          <span class="brand-xp">XP</span>
+        </div>
+        <div class="brand-edition">Professional</div>
+      </div>
+    </div>
+    <div class="boot-bar-wrap">
+      <div class="boot-bar-track">
+        <div class="boot-bar-blocks"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══ LOGIN SCREEN ═══ -->
+  <div id="login-screen" class="hidden">
+    <div class="login-topbar">
+      <div class="win-flag sm">
+        <div class="fp red"></div>
+        <div class="fp green"></div>
+        <div class="fp blue"></div>
+        <div class="fp yellow"></div>
+      </div>
+      <span class="login-title">Arturo Padilla <strong>XP</strong></span>
+    </div>
+
+    <div class="login-body">
+      <!-- LEFT PANEL -->
+      <div class="login-left">
+        <div class="login-brand">
+          <div class="win-flag login-flag-lg">
+            <div class="fp red"></div>
+            <div class="fp green"></div>
+            <div class="fp blue"></div>
+            <div class="fp yellow"></div>
+          </div>
+          <div>
+            <div class="login-brand-name">Arturo Padilla <span class="login-brand-xp">XP</span></div>
+            <div class="login-brand-sub">Financial Analyst &amp; Data Professional</div>
+          </div>
+        </div>
+        <p class="login-prompt">To begin, click on Arturo Padilla to log in</p>
+      </div>
+
+      <!-- DIVIDER -->
+      <div class="login-divider"></div>
+
+      <!-- RIGHT PANEL -->
+      <div class="login-right">
+        <div class="login-user" id="login-btn">
+          <div class="login-avatar"><img src="avatar.png" alt="Arturo Padilla" /></div>
+          <div class="login-user-info">
+            <div class="login-name">Arturo Padilla</div>
+            <div class="login-role">Financial Analyst &amp; Data Professional</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="login-botbar">
+      <button class="login-restart-btn" onclick="location.reload()">
+        <div class="win-flag sm">
+          <div class="fp red"></div>
+          <div class="fp green"></div>
+          <div class="fp blue"></div>
+          <div class="fp yellow"></div>
+        </div>
+        <span>Restart Arturo Padilla XP</span>
+      </button>
+      <span class="login-copy">After you log on, the portfolio is yours to explore. Every detail has been designed with
+        a purpose.</span>
+    </div>
+  </div>
+
+  <!-- ═══ DESKTOP ═══ -->
+  <div id="desktop" class="hidden">
+    <div id="desktop-icons"></div>
+    <div id="windows-container"></div>
+    <div id="ctx-menu" class="hidden"></div>
+  </div>
+
+  <!-- ═══ TASKBAR ═══ -->
+  <div id="taskbar" class="hidden">
+    <button id="start-btn" onclick="toggleStartMenu(event)">
+      <div class="win-flag sm">
+        <div class="fp red"></div>
+        <div class="fp green"></div>
+        <div class="fp blue"></div>
+        <div class="fp yellow"></div>
+      </div>
+      <span>start</span>
+    </button>
+    <div class="taskbar-sep"></div>
+    <div id="taskbar-wins"></div>
+    <div id="system-tray">
+      <span id="tray-vol" title="Volume">🔊</span>
+      <div id="clock"></div>
+    </div>
+  </div>
+
+  <!-- ═══ START MENU ═══ -->
+  <div id="start-menu" class="hidden">
+    <div class="sm-head">
+      <div class="sm-avatar">🧑‍💻</div>
+      <div class="sm-username">Arturo Padilla</div>
+    </div>
+    <div class="sm-body">
+      <div class="sm-left">
+        <div class="sm-app-item" data-app="about"><span>👤</span> About Me</div>
+        <div class="sm-app-item" data-app="resume"><span>📄</span> Resume</div>
+        <div class="sm-app-item" data-app="projects"><span>💼</span> Projects</div>
+        <div class="sm-app-item" data-app="skills"><span>⚡</span> Skills</div>
+        <div class="sm-app-item" data-app="contact"><span>✉️</span> Contact</div>
+        <div class="sm-sep"></div>
+        <div class="sm-app-item" data-app="minesweeper"><span>💣</span> Minesweeper</div>
+        <div class="sm-app-item" data-app="solitaire"><span>🃏</span> Solitaire</div>
+        <div class="sm-app-item" data-app="mediaplayer"><span>🎵</span> Media Player</div>
+        <div class="sm-app-item" data-app="notepad"><span>📝</span> Notepad</div>
+        <div class="sm-app-item" data-app="paint"><span>🎨</span> Paint</div>
+        <div class="sm-app-item" data-app="ie"><span>🌐</span> Internet Explorer</div>
+      </div>
+      <div class="sm-right">
+        <div class="sm-right-item" data-app="mycomputer"><span>🖥️</span> My Computer</div>
+        <div class="sm-right-item" data-app="about"><span>⚙️</span> Control Panel</div>
+        <div class="sm-sep"></div>
+        <div class="sm-right-item" id="sm-help"><span>❓</span> Help &amp; Support</div>
+        <div class="sm-sep"></div>
+      </div>
+    </div>
+    <div class="sm-foot">
+      <button class="sm-foot-btn" id="sm-logoff"><span>🔄</span> Log Off</button>
+      <button class="sm-foot-btn" id="sm-shutdown"><span>⏻</span> Turn Off Computer</button>
+    </div>
+  </div>
+
+  <!-- ═══ SHUTDOWN DIALOG ═══ -->
+  <div id="shutdown-overlay" class="hidden">
+    <div class="shutdown-dialog">
+      <div class="shutdown-hdr">
+        <div class="win-flag sm">
+          <div class="fp red"></div>
+          <div class="fp green"></div>
+          <div class="fp blue"></div>
+          <div class="fp yellow"></div>
+        </div>
+        <span>Windows <strong>XP</strong></span>
+      </div>
+      <p>What do you want the computer to do?</p>
+      <div class="shutdown-btns">
+        <button onclick="doShutdown('standby')">Stand By</button>
+        <button onclick="doShutdown('off')">Turn Off</button>
+        <button onclick="doShutdown('restart')">Restart</button>
+      </div>
+      <button id="shutdown-cancel" onclick="closeShutdown()">Cancel</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
